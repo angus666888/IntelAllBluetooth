@@ -1,0 +1,2 @@
+# IntelAllBluetooth
+基于MT7922BLT的intel全系列蓝牙驱动，仿冒BCM
