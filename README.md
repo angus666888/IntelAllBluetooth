@@ -3,7 +3,7 @@
 
 蓝牙总览：https://github.com/angus666888/Bluetooth-guide.git
 
-AX210加载成功
+AX211，AX210实测加载成功
 
 其余卡未经测试，基于MT7922开发，适配全系列intel网卡，可以提交log
 
